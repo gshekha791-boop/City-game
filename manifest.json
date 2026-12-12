@@ -1,0 +1,7 @@
+{
+  "version": "1",
+  "models": {
+    "car":  { "file": "car.glb",  "rotY": 0 },
+    "hero": { "file": "hero.glb", "rotY": 0 }
+  }
+}
